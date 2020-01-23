@@ -14,7 +14,7 @@ The following installation details are written for a Linux installation.
 4. Configure the GCC Arm Embedded Compiler location using: `$ mbed config -G GCC_ARM_PATH install_dir/gcc-arm-none-eabi-9-2019-q4-major/bin`
 
 ### Testing the Build
-1. Navigate to a directory that will contained the cloned repository.
+1. Navigate to a directory that will containe the cloned repository.
 2. Import the mbed program from Github using `$ mbed import https://github.com/djaenicke/k64f_robo_car.git`
 3. Copy the mbed_app_template.json file at the root of the cloned repository and name it mbed_app.json
 4. Compile the code using `mbed compile -m K64F -t GCC_ARM`
